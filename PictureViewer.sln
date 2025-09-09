@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PictureViewer", "PictureViewer\PictureViewer.csproj", "{E272611C-4F4B-4423-A33A-0624A1C5508F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E272611C-4F4B-4423-A33A-0624A1C5508F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E272611C-4F4B-4423-A33A-0624A1C5508F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E272611C-4F4B-4423-A33A-0624A1C5508F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E272611C-4F4B-4423-A33A-0624A1C5508F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96BEC083-DCE9-4AE7-A7FA-D390C2CFD40D}
+	EndGlobalSection
+EndGlobal
